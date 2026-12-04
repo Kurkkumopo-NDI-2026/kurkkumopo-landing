@@ -11,6 +11,7 @@ const fr = {
   },
   nav: {
     projects: 'Projets',
+    challenges: 'Défis',
     team: 'Équipe',
     night: 'La nuit',
     openMenu: 'Ouvrir le menu',
@@ -38,6 +39,32 @@ const fr = {
     label: 'PROJET',
     soonTitle: 'Bientôt',
     soonDesc: 'Le prochain projet apparaîtra ici.',
+  },
+  challenges: {
+    kicker: 'DÉFIS',
+    title: 'Les défis relevés avec MIRAGE.',
+    sub: "Notre jeu du sujet national, MIRAGE, porte aussi nos cinq défis. Ouvre une carte pour lire l'énoncé.",
+    label: 'DÉFI',
+    open: 'Le défi →',
+    items: [
+      [
+        'Développez façon TPS',
+        'Le projet construit comme une usine Toyota : Quality Gate vert, tests, couverture, commits réguliers et amélioration continue.',
+      ],
+      ['GreenSkill', 'Un skill Claude qui repère et corrige le code qui surconsomme CPU, mémoire, I/O ou réseau, mesures avant et après.'],
+      [
+        "IA qu'à demander",
+        "Un serveur MCP branché sur le jeu : une IA externe suit Stéphane depuis le QG et lui propose des ordres qu'il valide en jeu.",
+      ],
+      [
+        'curl-moi ça',
+        'Le jeu aussi dans le terminal : curl -sL kurkkumopo.info affiche le cockpit en texte et en couleurs, sur 80 colonnes.',
+      ],
+      [
+        'Un café, deux sucres, trois erreurs dans les logs',
+        'Les erreurs du code, de la base, de l’API et du serveur web journalisées, puis retrouvées en quelques clics dans Grafana.',
+      ],
+    ] as [string, string][],
   },
   team: {
     kicker: 'ÉQUIPE',
@@ -93,6 +120,7 @@ const en: Messages = {
   },
   nav: {
     projects: 'Projects',
+    challenges: 'Challenges',
     team: 'Team',
     night: 'The night',
     openMenu: 'Open menu',
@@ -120,6 +148,29 @@ const en: Messages = {
     label: 'PROJECT',
     soonTitle: 'Coming soon',
     soonDesc: 'The next project will show up here.',
+  },
+  challenges: {
+    kicker: 'CHALLENGES',
+    title: 'The challenges we took on with MIRAGE.',
+    sub: 'Our game for the national subject, MIRAGE, also carries our five challenges. Open a card to read the brief.',
+    label: 'CHALLENGE',
+    open: 'The challenge →',
+    items: [
+      [
+        'Développez façon TPS',
+        'The project built like a Toyota plant: green Quality Gate, tests, coverage, regular commits and continuous improvement.',
+      ],
+      ['GreenSkill', 'A Claude skill that finds and fixes code wasting CPU, memory, I/O or network, measured before and after.'],
+      [
+        "IA qu'à demander",
+        'An MCP server wired to the game: an outside AI follows Stéphane from HQ and proposes orders he accepts in the game.',
+      ],
+      ['curl-moi ça', 'The game in the terminal too: curl -sL kurkkumopo.info shows the cockpit as colored text, 80 columns wide.'],
+      [
+        'Un café, deux sucres, trois erreurs dans les logs',
+        'Errors from the code, the database, the API and the web server are logged, then found in a few clicks in Grafana.',
+      ],
+    ] as [string, string][],
   },
   team: {
     kicker: 'TEAM',
@@ -173,6 +224,7 @@ const fi: Messages = {
   },
   nav: {
     projects: 'Projektit',
+    challenges: 'Haasteet',
     team: 'Tiimi',
     night: 'Yö',
     openMenu: 'Avaa valikko',
@@ -200,6 +252,29 @@ const fi: Messages = {
     label: 'PROJEKTI',
     soonTitle: 'Tulossa pian',
     soonDesc: 'Seuraava projekti ilmestyy tähän.',
+  },
+  challenges: {
+    kicker: 'HAASTEET',
+    title: 'Haasteet, jotka teimme MIRAGEn kanssa.',
+    sub: 'Kansallisen aiheen pelimme MIRAGE kantaa myös viittä haastettamme. Avaa kortti lukeaksesi tehtävän.',
+    label: 'HAASTE',
+    open: 'Haaste →',
+    items: [
+      [
+        'Développez façon TPS',
+        'Projekti rakennettu kuin Toyotan tehdas: vihreä Quality Gate, testit, kattavuus, säännölliset commitit ja jatkuva parantaminen.',
+      ],
+      ['GreenSkill', 'Claude-skill, joka löytää ja korjaa koodin, joka kuluttaa liikaa prosessoria, muistia, I/O:ta tai verkkoa.'],
+      [
+        "IA qu'à demander",
+        'Peliin kytketty MCP-palvelin: ulkoinen tekoäly seuraa Stéphanea päämajasta ja ehdottaa käskyjä, jotka hän hyväksyy pelissä.',
+      ],
+      ['curl-moi ça', 'Peli myös terminaalissa: curl -sL kurkkumopo.info näyttää ohjaamon värillisenä tekstinä, 80 merkin levyisenä.'],
+      [
+        'Un café, deux sucres, trois erreurs dans les logs',
+        'Koodin, tietokannan, API:n ja verkkopalvelimen virheet kirjataan ja löytyvät muutamalla klikkauksella Grafanasta.',
+      ],
+    ] as [string, string][],
   },
   team: {
     kicker: 'TIIMI',

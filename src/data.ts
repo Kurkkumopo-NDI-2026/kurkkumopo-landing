@@ -69,5 +69,21 @@ export const PROJECTS: Project[] = ALL_PROJECTS.length
 
 const n = String(ALL_PROJECTS.length).padStart(2, '0')
 
+export interface Challenge {
+  num: string
+  /** organisme qui propose le défi */
+  by: string
+  url: string
+}
+
+// Défis choisis, dans l'ordre des textes de t.challenges.items
+export const CHALLENGES: Challenge[] = [
+  ['Toyota Motor Manufacturing France', '01a22d66-47a5-78af-bc8f-61b1e59273e3'],
+  ['Salvia Développement', '01a21f23-42c9-7c60-89c8-11ec0c8b6ee4'],
+  ['Cyberg', '01a21d6c-59ac-7989-829e-9b1e89e6bf0b'],
+  ['Othila Academy', '01a22bfb-7700-71ba-8812-1cc70aa7f82b'],
+  ['Campus la Futaie', '01a20815-a15b-7ef3-a499-50a07046966a'],
+].map(([by, id], i) => ({ num: String(i + 1).padStart(2, '0'), by, url: 'https://www.nuitdelinfo.com/defis/' + id }))
+
 // libellés dans les traductions (t.stats), dans le même ordre
 export const STATS = ['04', '01', n, '99']

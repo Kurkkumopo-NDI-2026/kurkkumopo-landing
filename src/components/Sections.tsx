@@ -3,7 +3,7 @@ import pixel from '../assets/kurkkumopo-pixel.png'
 import rouge from '../assets/kurkkumopo-pixel-rouge.png'
 import vert2 from '../assets/kurkkumopo-pixel-vert2.png'
 import orange from '../assets/kurkkumopo-pixel-orange.png'
-import { GITHUB_ORG, PROJECTS, STATS, TEAM } from '../data'
+import { CHALLENGES, GITHUB_ORG, PROJECTS, STATS, TEAM } from '../data'
 import { useI18n } from '../i18n/context'
 import { Kart, Road, Track } from './pixel'
 import { silkLabel } from './styles'
@@ -114,6 +114,46 @@ export function Projects() {
             <span style={{ position: 'relative', fontSize: 14, color: 'var(--accent-ink)' }}>{p.stack}</span>
           </a>
         ))}
+      </div>
+    </section>
+  )
+}
+
+export function Challenges() {
+  const { t } = useI18n()
+  return (
+    <section id="defis" style={{ borderBottom: B }}>
+      <SectionHead kicker={t.challenges.kicker} title={t.challenges.title} sub={t.challenges.sub} maxWidth="14em" />
+      <div className="kh-defis" style={{ borderTop: B }}>
+        {CHALLENGES.map((c, i) => {
+          const [title, desc] = t.challenges.items[i]
+          return (
+            <a
+              key={c.num}
+              href={c.url}
+              target="_blank"
+              rel="noreferrer"
+              className="kh-defi"
+              style={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 14,
+                padding: 32,
+                textDecoration: 'none',
+                color: 'var(--text)',
+              }}
+            >
+              <span style={silkLabel(11)}>
+                {t.challenges.label} {c.num} · {c.by}
+              </span>
+              <h3 style={{ fontSize: 'clamp(20px,1.8vw,26px)', lineHeight: 1.15, letterSpacing: '-.02em', fontWeight: 500, margin: 0 }}>
+                {title}
+              </h3>
+              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: 'var(--muted)', flex: 1, textWrap: 'pretty' }}>{desc}</p>
+              <span style={{ fontSize: 14, color: 'var(--accent-ink)' }}>{t.challenges.open}</span>
+            </a>
+          )
+        })}
       </div>
     </section>
   )

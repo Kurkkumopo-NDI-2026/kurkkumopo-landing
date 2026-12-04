@@ -150,6 +150,23 @@ header {
   }
 }
 
+/* challenges */
+.kh-defis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.kh-defi {
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background 0.15s;
+}
+.kh-defi:hover {
+  background: var(--surface);
+}
+.kh-defi:hover h3 {
+  color: var(--accent-ink);
+}
+
 /* team */
 .kh-team {
   position: relative;
