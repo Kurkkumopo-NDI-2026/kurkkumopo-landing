@@ -65,6 +65,11 @@ header {
   white-space: nowrap;
 }
 /* pas d'overflow: hidden sur le header : le menu des langues déborde dessous */
+/* les cartes sont des liens https mais portent des paragraphes : leur texte revient à la ligne */
+section a.kh-proj,
+section a.kh-defi {
+  white-space: normal;
+}
 
 /* hovers */
 .kh1:hover {

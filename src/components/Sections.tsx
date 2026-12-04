@@ -90,7 +90,7 @@ export function Projects() {
               style={{
                 position: 'absolute',
                 inset: 0,
-                background: 'linear-gradient(180deg,rgba(var(--bg-rgb),0) 30%,rgba(var(--bg-rgb),.92) 100%)',
+                background: 'linear-gradient(180deg,rgba(var(--bg-rgb),.1) 0%,rgba(var(--bg-rgb),.85) 50%,rgba(var(--bg-rgb),.97) 100%)',
               }}
             />
             <span style={{ position: 'relative', ...silkLabel(11) }}>
@@ -144,8 +144,9 @@ export function Challenges() {
               }}
             >
               <span style={silkLabel(11)}>
-                {t.challenges.label} {c.num} · {c.by}
+                {t.challenges.label} {c.num}
               </span>
+              <span style={{ fontSize: 13, color: 'var(--muted)' }}>{c.by}</span>
               <h3 style={{ fontSize: 'clamp(20px,1.8vw,26px)', lineHeight: 1.15, letterSpacing: '-.02em', fontWeight: 500, margin: 0 }}>
                 {title}
               </h3>
