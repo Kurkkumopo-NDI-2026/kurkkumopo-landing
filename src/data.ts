@@ -1,4 +1,5 @@
 import pixel from './assets/kurkkumopo-pixel.png'
+import mirage from './assets/mirage.webp'
 
 export const GITHUB_ORG = 'https://github.com/Kurkkumopo-NDI-2026'
 
@@ -51,7 +52,16 @@ export interface Project extends ProjectInput {
 }
 
 // Ajouter un projet (terminé) : { title, desc, stack, url, banner: importedImage }
-export const ALL_PROJECTS: ProjectInput[] = []
+// desc : texte de secours, la description affichée vient des traductions (t.projects.items, même ordre)
+export const ALL_PROJECTS: ProjectInput[] = [
+  {
+    title: 'MIRAGE',
+    desc: 'Le jeu du sujet national : suivre Stéphane dans le désert du Namib depuis un cockpit 3D, avec MIRA.',
+    stack: 'TypeScript · three.js · Hono · SQLite · MCP',
+    url: 'https://kurkkumopo.info',
+    banner: mirage,
+  },
+]
 
 export const PROJECTS: Project[] = ALL_PROJECTS.length
   ? ALL_PROJECTS.map((p, i) => ({ ...p, num: String(i + 1).padStart(2, '0'), size: 'cover', render: 'auto' }))
