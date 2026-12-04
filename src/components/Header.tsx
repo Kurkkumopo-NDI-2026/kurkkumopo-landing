@@ -18,6 +18,7 @@ const navLink = {
 
 const LINKS = [
   { href: '#projets', key: 'projects' },
+  { href: '#defis', key: 'challenges' },
   { href: '#equipe', key: 'team' },
   { href: '#stats', key: 'night' },
 ] as const

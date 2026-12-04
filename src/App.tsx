@@ -1,7 +1,7 @@
 import { Header } from './components/Header'
 import { useFitZoom } from './useFitZoom'
 import { Hero } from './components/Hero'
-import { Cta, Footer, Projects, Stats, Team } from './components/Sections'
+import { Challenges, Cta, Footer, Projects, Stats, Team } from './components/Sections'
 
 export default function App() {
   const wrapRef = useFitZoom<HTMLDivElement>()
@@ -29,6 +29,7 @@ export default function App() {
         <Hero />
         <Stats />
         <Projects />
+        <Challenges />
         <Team />
         <Cta />
         <Footer />
