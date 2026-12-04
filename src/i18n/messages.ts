@@ -39,6 +39,9 @@ const fr = {
     label: 'PROJET',
     soonTitle: 'Bientôt',
     soonDesc: 'Le prochain projet apparaîtra ici.',
+    items: [
+      "Notre jeu du sujet national. Stéphane est seul dans le désert du Namib : depuis un cockpit 3D, on gère l'énergie, l'eau, les robots et les crises avec MIRA, l'IA de bord. Aussi jouable dans le terminal : curl -sL kurkkumopo.info.",
+    ],
   },
   challenges: {
     kicker: 'DÉFIS',
@@ -148,6 +151,9 @@ const en: Messages = {
     label: 'PROJECT',
     soonTitle: 'Coming soon',
     soonDesc: 'The next project will show up here.',
+    items: [
+      'Our game for the national subject. Stéphane is alone in the Namib desert: from a 3D cockpit, you manage energy, water, robots and crises with MIRA, the onboard AI. Also playable in the terminal: curl -sL kurkkumopo.info.',
+    ],
   },
   challenges: {
     kicker: 'CHALLENGES',
@@ -252,6 +258,9 @@ const fi: Messages = {
     label: 'PROJEKTI',
     soonTitle: 'Tulossa pian',
     soonDesc: 'Seuraava projekti ilmestyy tähän.',
+    items: [
+      'Peli kansalliseen aiheeseen. Stéphane on yksin Namibin autiomaassa: 3D-ohjaamosta hoidetaan energiaa, vettä, robotteja ja kriisejä MIRAn, aluksen tekoälyn, kanssa. Pelattavissa myös terminaalissa: curl -sL kurkkumopo.info.',
+    ],
   },
   challenges: {
     kicker: 'HAASTEET',

@@ -58,7 +58,7 @@ export function Projects() {
     <section id="projets" style={{ borderBottom: B }}>
       <SectionHead kicker={t.projects.kicker} title={t.projects.title} sub={t.projects.sub} maxWidth="14em" />
       <div className="kh-projrow" style={{ display: 'flex', borderTop: B, minHeight: 360 }}>
-        {PROJECTS.map((p) => (
+        {PROJECTS.map((p, i) => (
           <a
             key={p.num}
             href={p.url}
@@ -109,7 +109,7 @@ export function Projects() {
               {p.placeholder ? t.projects.soonTitle : p.title}
             </h3>
             <p style={{ position: 'relative', margin: 0, fontSize: 15, lineHeight: 1.6, color: 'var(--muted-2)' }}>
-              {p.placeholder ? t.projects.soonDesc : p.desc}
+              {p.placeholder ? t.projects.soonDesc : (t.projects.items[i] ?? p.desc)}
             </p>
             <span style={{ position: 'relative', fontSize: 14, color: 'var(--accent-ink)' }}>{p.stack}</span>
           </a>
